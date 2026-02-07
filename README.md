@@ -6,6 +6,7 @@ My current area of focus is programming in Rust 🦀 in the cloud ☁️ across 
 I have spent considerable time on securing the cloud and software supply chain security (SLSA, in-toto, cosign, zero-trust, SPIFFE/SPIRE). 
 
 Outside of software I spend my free time with my family and our dogs 🐶, or lifting heavy things. 
+
 Hobbies include: Historical non-fiction, nutrition, theology, biology, healthcare tech, and politics. 
 
 ### Why Rust in the cloud? 
